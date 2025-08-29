@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+    <!-- Animated Grid Background -->
+    <div class="grid-bg"></div>
+    <div class="gradient-overlay"></div>
+    <div class="scanlines"></div>
+
+    <!-- Animated Shapes -->
+    <div class="shapes-container">
+        <div class="shape shape-circle"></div>
+        <div class="shape shape-triangle"></div>
+        <div class="shape shape-square"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF5E00;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#00B2FF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                    <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" fill="url(#logoGradient)" opacity="0.3"/>
+                    <circle cx="20" cy="20" r="3" fill="url(#logoGradient)"/>
+                </svg>
+                <span class="logo-text">MY PORTFOLIO</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact Me</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="text-rotator">
+                <div class="text-set active">
+                    <h1 class="glitch-text" data-text="KURAPATI V S S AMRUTHA VARSHINI">KURAPATI V S S AMRUTHA VARSHINI</h1>
+                </div>
+            </div>
+        </div>
+        <div class="cta-container">
+            <a href="Resume_Amrutha Varshini.pdf" class="cta-button cta-primary">Download CV</a>
+			<a href="#contact" class="cta-button cta-secondary">Contact Info</a>
+        </div>
+    </section>
+
+    <!-- Features Section with Tabs -->
+	<section class="about" id="about">
+        <h2 class="section-title">About</h2>
+        <div class="about-container">
+            <div class="about-tabs">
+                <div class="content-panel active" id="about">
+				<h3>Professional Summary</h3>
+                    <p>I am Amrutha Varshini, I'm a recent Computer Science and Engineering graduate skilled in Python, Java, and SQL. Quick to adapt to new technologies and committed to continuous learning. Ready to take on real-world challenges with a problem-solving mindset</p>
+				<h3>Education</h3>
+					<p><strong>Bachelor of Technology</strong><br>
+						 KKR & KSR Institute of Technology and Sciences<br>
+						 Computer Science and Engineering<br>
+						 Score: 78%
+					</p>
+					<p><strong>Intermediate</strong><br>
+					     Sri Chaitanya Junior College<br>
+						 Score: 93%
+					</p>
+					<p><strong>SSC</strong><br>
+					     Bhashyam High School<br>
+						 Score: 87%
+					</p>
+                </div>
+			</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="skills" id="skills">
+        <h2 class="section-title">SKILLS</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3><center>Python</center></h3><br>
+				<h3><center>Java</center></h3><br>
+				<h3><center>SQL</center></h3><br>
+                
+            </div>
+        </div>
+        
+        <!-- Second row with reversed layout -->
+        <div class="projects" id="projects">
+            <div class="about-text">
+                
+                <h2>PROJECTS</h2>
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <center><img src="project.jpg" alt="Project" class="project-img"/></center>
+
+
+                    </div>
+                    <h2 class="experience-sub-title- project-title">Project One</h2>
+                    <div class="cta-containeer">
+                        <center><button class="cta-button cta-primary" onclick="location.href='https://github.com/Kurapati-varshini/data-duplication'">
+                            Github
+                        </button></center>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="projects" id="projects">
+            <div class="about-text">
+                
+                
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <center><img src="snake.jpeg" alt="Project" class="project-img"/></center>
+
+                    </div>
+                    <h2 class="experience-sub-title- project-title">Project Two</h2>
+                    <div class="cta-containeer">
+                        <center><button class="cta-button cta-primary" onclick="location.href='https://github.com/Kurapati-varshini/data-duplication'">
+                            Github
+                        </button></center>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+            <div class="about-text">
+                
+                
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <center><img src="portfolio.jpg" alt="Project" class="project-img"/></center>
+
+                    </div>
+                    <h2 class="experience-sub-title- project-title">Project Three</h2>
+                    <div class="cta-containeer">
+                        <center><button class="cta-button cta-primary" onclick="location.href='https://stalwart-tartufo-942f0a.netlify.app/'">
+                            View
+                        </button></center>
+                    </div>
+                </div>
+            </div>
+        
+    
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm">
+                    
+            <div class="contact-info">
+                <h3>Connect With Me</h3>
+                <div class="info-item">
+                    <div class="info-icon">📧</div>
+                    <div class="info-details">
+                        <h4>Email</h4>
+                        <p>kurapativarshini084@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📱</div>
+                    <div class="info-details">
+                        <h4>Phone</h4>
+                        <p>+91-9247325115</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-details">
+                        <h4>Location</h4>
+                        <p>Guntur, Andhra Pradesh</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="copyright">Copyright © 2025 Kurapati V S S Amrutha Varshini. All rights are reserved </p>
+        </div>
+    </footer>
+<script src="templatemo-electric-scripts.js"></script>
+</body>
+</html>
